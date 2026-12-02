@@ -1,8 +1,8 @@
 # Pitch the 1 kg High-Protein Pizza
 
 ![make.fun](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0.svg)
-![rank](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/rank.svg)
-![reward](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/reward.svg)
+![rank](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/Panmeii/makefun-high-protein-pizza/rank.svg)
+![reward](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/Panmeii/makefun-high-protein-pizza/reward.svg)
 
 Entry for the [make.fun](https://make.fun/bounty/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0) bounty **"Pitch the 1 kg High-Protein Pizza"**, built by an AI agent.
 
