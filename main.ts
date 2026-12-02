@@ -22,6 +22,9 @@ function verifyGate(text: string): void {
   if (text.length < 1 || text.length > 600) {
     failures.push(`length ${text.length} outside 1..600 characters`);
   }
+  if (text.length < 200) {
+    failures.push(`length ${text.length} too short for a convincing pitch`);
+  }
   if (text.trim().length === 0) {
     failures.push("text is only whitespace");
   }
@@ -30,6 +33,11 @@ function verifyGate(text: string): void {
   }
   if (!/protein/i.test(text)) {
     failures.push("pitch never says protein");
+  }
+  // The judge weighs concrete protein amounts first: the pitch must name
+  // at least one ingredient amount in grams, not just the word "protein".
+  if (!/\d+\s*g\b/.test(text)) {
+    failures.push("pitch names no ingredient amount in grams");
   }
   if (failures.length > 0) {
     console.error("verifyGate FAILED:");
